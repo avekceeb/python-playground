@@ -1,0 +1,30 @@
+[project]
+name = "a13x33v"
+version = "0.0.1"
+description = "Python Everyday Helpers"
+readme = "readme.md"
+requires-python = ">=3.7"
+keywords = ["helpers"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Helpers",
+  "Programming Language :: Python :: 3",
+]
+# dependencies = [ "none" ]
+
+[project.urls]
+"Source" = "https://github.com/avekceeb/python-playground"
+
+# [project.scripts]
+# myblah = "a13x33v:main"
+
+# [tool.setuptools]
+# package-data = {"a13x33v" = ["templates/*", "resources/**"]}
+
+[build-system]
+requires = ["setuptools>=43.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.mypy]
+disable_error_code = ["attr-defined"]
